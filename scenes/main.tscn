@@ -1,0 +1,15 @@
+[gd_scene load_steps=2 format=3 uid="uid://dnybn40a1jx23"]
+
+[ext_resource type="Script" path="res://scripts/game_manager.gd" id="1_s3p8r"]
+
+[node name="Main" type="Node3D"]
+script = ExtResource("1_s3p8r")
+
+[node name="GameManager" type="Node" parent="."]
+script = ExtResource("1_s3p8r")
+
+[node name="Camera3D" type="Camera3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2, 0)
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="."]
+transform = Transform3D(0.866025, -0.433013, 0.25, 0, 0.866025, 0.5, -0.5, -0.433013, 0.75, 0, 10, 0)
